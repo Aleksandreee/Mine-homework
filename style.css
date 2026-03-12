@@ -1,0 +1,158 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: rgb(180, 143, 98);
+}
+.all-container {
+  max-width: 1160px;
+  height: 529px;
+  /* background-color: #a5adbb; */
+  display: flex;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+.background-div {
+  max-width: 1160;
+  height: 529px;
+  border-radius: 16px;
+  background-color: aqua;
+}
+.main-container {
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+  background-color: white;
+}
+.second-container {
+  padding-left: 24px;
+  padding-top: 32px;
+  display: flex;
+  justify-content: space-between;
+}
+.Peperoni {
+  width: 198px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 24px;
+  color: #081f32;
+}
+.information {
+  width: 312px;
+  height: 75px;
+  font-weight: 400px;
+  font-size: 16px;
+  color: #6e798c;
+  padding-left: 24px;
+  padding-top: 24px;
+}
+.radius {
+  display: flex;
+  gap: 43px;
+  padding-left: 24px;
+  padding-top: 24px;
+  color: #a5adbb;
+}
+.prices {
+  padding-left: 24px;
+  padding-top: 41px;
+  display: flex;
+  justify-content: space-between;
+}
+.nowprice {
+  width: 88px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 25px;
+  color: #081f32;
+  display: flex;
+  gap: 8px;
+}
+.oldprice {
+  width: 73px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 20px;
+  color: #f8593b;
+  text-decoration: line-through;
+  padding-top: 4px;
+}
+.Button {
+  width: 114px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: #2ecc71;
+  margin-right: 29px;
+  border: 0;
+}
+.Button a {
+  text-decoration: none;
+  color: white;
+}
+.spageti {
+  width: 360px;
+  height: 528px;
+  border-radius: 16px;
+  background-color: white;
+}
+.spageti-size {
+  width: 198px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 24px;
+  color: #081f32;
+}
+.spageti-name {
+  display: flex;
+  padding-left: 24px;
+  padding-top: 34px;
+  justify-content: space-between;
+}
+.text-information {
+  padding-left: 24px;
+  padding-top: 24px;
+  color: #6e798c;
+}
+.radius-info {
+  display: flex;
+  gap: 43px 53px;
+  padding-left: 24px;
+  padding-top: 24px;
+  color: #a5adbb;
+}
+.prices-container {
+  padding-left: 24px;
+  padding-top: 41px;
+  display: flex;
+  justify-content: space-between;
+  padding-right: 24px;
+}
+.nowprice {
+  width: 88px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 28px;
+  color: #081f32;
+}
+.old-price {
+  width: 73px;
+  height: 25px;
+  font-weight: 400px;
+  font-size: 20px;
+  color: #f8593b;
+  text-decoration: line-through;
+  padding-top: 4px;
+}
+.Button-container {
+  width: 114px;
+  height: 44px;
+  background-color: #2ecc71;
+  border-radius: 4px;
+  border: 0;
+}
+.Button-container a {
+  text-decoration: none;
+  color: white;
+}
